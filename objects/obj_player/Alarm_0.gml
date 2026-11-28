@@ -1,0 +1,1 @@
+particle_system_shoot = part_system_create(ParticleSystem1);

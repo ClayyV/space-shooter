@@ -1,0 +1,1 @@
+scr_Clear_Instances(sprite_width*2);
